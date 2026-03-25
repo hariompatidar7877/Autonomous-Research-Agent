@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.sqlite3
+research_agent.db
+logs/
+.ipynb_checkpoints/
+venv/
